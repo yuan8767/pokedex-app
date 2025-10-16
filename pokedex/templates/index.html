@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>复古宝可梦图鉴</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="pokedex-container">
+        <!-- 左侧面板：宝可梦列表 -->
+        <div class="left-panel">
+            <div class="screen list-screen">
+                <ul id="pokemon-list">
+                    <!-- JavaScript 将在此处填充宝可梦 -->
+                </ul>
+            </div>
+            <div class="left-controls">
+                <div class="d-pad">
+                    <div class="d-pad-center"></div>
+                </div>
+                <div class="action-buttons">
+                    <div class="round-button red"></div>
+                    <div class="round-button blue"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧面板：宝可梦视图 -->
+        <div class="right-panel">
+            <div class="screen view-screen">
+                <p id="hint-text">点击左侧列表<br>查看宝可梦</p>
+                <img id="pokemon-sprite" src="" alt="Pokemon Sprite" class="hidden">
+                <div id="pokemon-info">
+                    <span id="pokemon-id"></span>
+                    <span id="pokemon-name"></span>
+                </div>
+            </div>
+            <div class="right-controls">
+                <div class="info-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+                <div class="description-box">
+                    <p>第二世代图鉴</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

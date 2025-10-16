@@ -1,0 +1,213 @@
+/* 全局样式和字体 */
+body {
+    background-color: #333;
+    font-family: 'Press Start 2P', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+/* 图鉴主容器 */
+.pokedex-container {
+    display: flex;
+    width: 900px;
+    height: 600px;
+    background-color: #d12a2a; /* 复古红色 */
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    border: 5px solid #a01a1a;
+}
+
+/* 面板通用样式 */
+.left-panel, .right-panel {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.left-panel {
+    width: 45%;
+    border-right: 5px solid #a01a1a;
+}
+
+.right-panel {
+    width: 55%;
+}
+
+/* 屏幕样式 */
+.screen {
+    background-color: #9ead86; /* 复古屏幕绿色 */
+    border: 10px solid #495449;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+    padding: 15px;
+}
+
+.list-screen {
+    height: 75%;
+    overflow-y: scroll;
+}
+
+.view-screen {
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* 滚动条样式 */
+.list-screen::-webkit-scrollbar {
+    width: 10px;
+}
+.list-screen::-webkit-scrollbar-track {
+    background: #495449;
+}
+.list-screen::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 5px;
+}
+
+/* 宝可梦列表 */
+#pokemon-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#pokemon-list li {
+    padding: 5px 10px;
+    cursor: pointer;
+    text-transform: capitalize;
+    font-size: 14px;
+    border-bottom: 2px dotted #495449;
+}
+
+#pokemon-list li:hover {
+    background-color: #495449;
+    color: #9ead86;
+}
+
+/* 宝可梦视图 */
+#hint-text {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#pokemon-sprite {
+    max-width: 150px;
+    max-height: 150px;
+    image-rendering: pixelated; /* 保持像素风格 */
+}
+
+#pokemon-info {
+    position: absolute;
+    bottom: 10px;
+    width: 90%;
+    background-color: #495449;
+    color: #9ead86;
+    padding: 5px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+#pokemon-id {
+    margin-right: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* 控制器样式 */
+.left-controls, .right-controls {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.d-pad {
+    width: 80px;
+    height: 80px;
+    background-color: #333;
+    position: relative;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.d-pad::before, .d-pad::after {
+    content: '';
+    position: absolute;
+    background-color: #333;
+}
+.d-pad::before {
+    width: 100px;
+    height: 30px;
+    left: -10px;
+    top: 25px;
+}
+.d-pad::after {
+    width: 30px;
+    height: 100px;
+    left: 25px;
+    top: -10px;
+}
+.d-pad-center {
+    width: 20px;
+    height: 20px;
+    background-color: #555;
+    border-radius: 50%;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    z-index: 1;
+}
+
+.action-buttons {
+    margin-left: auto;
+}
+
+.round-button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    margin: 5px;
+}
+.red { background-color: #ff3b3b; }
+.blue { background-color: #3b9cff; }
+
+
+.right-controls .info-lights {
+    display: flex;
+}
+.light {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    margin: 5px;
+}
+.light.red { background-color: #ff3b3b; }
+.light.yellow { background-color: #ffeb3b; }
+.light.green { background-color: #4caf50; }
+
+.description-box {
+    width: 150px;
+    height: 50px;
+    background-color: #333;
+    color: #eee;
+    margin-left: auto;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    text-align: center;
+}
